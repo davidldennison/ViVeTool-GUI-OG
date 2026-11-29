@@ -9,7 +9,7 @@ ViVeTool-GUI-OG/
 `-- ViVeTool-GUI/     GUI source and bundled feature scanner
 ```
 
-The GUI scanner includes the mach2 executable that successfully scanned the user's symbol folder, along with its matching DIA DLL. The binary provenance and SHA-256 are listed in [UPSTREAMS.md](UPSTREAMS.md).
+The GUI scanner includes the current shared mach2 build and matching DIA DLL. The earlier binary successfully scanned the user's symbol folder; the refreshed binary and its provenance are documented in [UPSTREAMS.md](UPSTREAMS.md), and its full-folder scan still needs revalidation.
 
 This fixed edition intentionally excludes experimental redesigns, extra scan paths, AI or API lookups, and other network-dependent features. Those belong in a separate `ViVeTool-GUI-Revamped` repository.
 
