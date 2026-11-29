@@ -1,0 +1,449 @@
+--- D:/17692/features_nosymbols.txt	Sat Jul 07 21:21:58 2018
++++ D:/17704/features_nosymbols.txt	Sat Jul 07 20:54:58 2018
+@@ -26,0 +27 @@
++  AltTabBlowout: 0
+@@ -33,0 +35 @@
++  ArrowKeysUnselect: 0
+@@ -35,0 +38 @@
++  AssistGlyphIcon: 0
+@@ -48 +51 @@
+-  AutoFormFill_CDSRoaming: 0
++  AutoFormfill_Consent_Icon: 0
+@@ -50,0 +54,3 @@
++  AutoplayGlobalSettingSoftlandingEvent: 0
++  AutoplaySiteSettingSoftlandingEvent: 0
++  AzureSecurityMitigations: 0
+@@ -51,0 +58 @@
++  BingImageSearch: 0
+@@ -57,0 +65 @@
++  BluetoothA2DPSinkAbsoluteVolume: 0
+@@ -66,0 +75 @@
++  Book_Classroom_Annotations_Sharing: 0
+@@ -68,0 +78 @@
++  BrowserFramePerfAnalysisImprovements: 0
+@@ -72,0 +83 @@
++  CExecUsesConhost: 0
+@@ -106,0 +118 @@
++  ContainerDiagnosticService: 0
+@@ -109,0 +122 @@
++  CoreUefiSecVolumeLocation: 0
+@@ -117,0 +131,2 @@
++  CtrlBackspaceRemovesWord: 0
++  CurrentVmVersionIsDefault: 0
+@@ -120,0 +136 @@
++  D3D12AutoBreadcrumbsAlwaysOn: 0
+@@ -123,0 +140 @@
++  D3D12DeviceRemovedExtendedDataAlwaysOn: 0
+@@ -147,0 +165 @@
++  DMCloakArm32AsPhone: 0
+@@ -161,0 +180 @@
++  DeviceManagementBrokerForMultiSessionSku: 0
+@@ -163,0 +183 @@
++  DisableAppcontainerFixups: 0
+@@ -169 +188,0 @@
+-  DplAppKeyCaching: 0
+@@ -176,0 +196 @@
++  EPUB_Dictionary: 0
+@@ -179,0 +200 @@
++  EPUB_IrlenTheme: 0
+@@ -187 +208 @@
+-  EfsFekDplProtection: 0
++  EmbeddedFetch: 0
+@@ -197,0 +219 @@
++  ErrorFeedback: 0
+@@ -202,0 +225 @@
++  ExtendSuspendTimeout: 0
+@@ -219,0 +243 @@
++  FastNewTabCreation: 0
+@@ -231 +254,0 @@
+-  FluentSettings: 0
+@@ -241,0 +265 @@
++  HCL_VMGS: 0
+@@ -242,0 +267 @@
++  HVSIAcceleratedGraphics: 0
+@@ -243,0 +269,3 @@
++  HVSIGpuMirrorAll: 0
++  HVSIHnsMirroredNetworking: 0
++  HVSIHnsV2Api: 0
+@@ -248,0 +277,3 @@
++  Hcl: 0
++  HcsGpuRequireDevice: 0
++  HcsSecurityMitigation: 0
+@@ -250,0 +282,2 @@
++  HnsMirroredNetworking: 0
++  HnsV2Api: 0
+@@ -273 +306 @@
+-  JapaneseIMEReliabilityBugFixRS3: 0
++  IsoWrapperValidationLevel: 0
+@@ -277,0 +311 @@
++  LearningTools_PartsOfSpeechColor: 0
+@@ -285,0 +320 @@
++  Library_Samples_Sync: 0
+@@ -291,2 +325,0 @@
+-  MediaAutoPlayOption: 0
+-  MediaAutoPlayPerSiteOption: 0
+@@ -297 +329,0 @@
+-  MiniMe: 0
+@@ -299 +330,0 @@
+-  MixedRealitySharing: 0
+@@ -312 +342,0 @@
+-  NavViewHubPane: 0
+@@ -315,0 +346,3 @@
++  NewAutoPlayGlobalSetting: 0
++  NewAutoPlayPerSiteSetting: 0
++  NewShell: 0
+@@ -319,0 +353 @@
++  NoNvramThrottling: 0
+@@ -325 +359 @@
+-  OctagonNewLuaFramework: 0
++  OctagonProdAttestationUrl: 0
+@@ -328,0 +363,2 @@
++  OneBoxAnimationDuration: 0
++  OneSettingsClientFlightSettings: 0
+@@ -329,0 +366 @@
++  OneSettingsEnvironment: 0
+@@ -342,0 +380 @@
++  PdfFriendlyAddressBar: 0
+@@ -345,0 +384 @@
++  PersistentMemoryTest: 0
+@@ -349,0 +389 @@
++  PinButton_PdfReadingBar: 0
+@@ -351,0 +392 @@
++  PinToTaskbarConsentDialog: 0
+@@ -353,0 +395,2 @@
++  PinnedSitesUserGroups: 0
++  PinningHostExtension: 0
+@@ -355,0 +399 @@
++  PreclassificationWithThirdPartySoftware: 0
+@@ -358,0 +403 @@
++  PrereleaseVmVersions: 0
+@@ -369,0 +415,2 @@
++  ReadingBarHoverBehavior: 0
++  ReadingBarLayoutChange: 0
+@@ -372,0 +420,5 @@
++  ReadingView_Dictionary: 0
++  ReadingView_Discoverability_ConsumerSku: 0
++  ReadingView_Discoverability_EDUSku: 0
++  ReadingView_IrlenTheme: 0
++  ReadingView_LineFocus: 0
+@@ -375,0 +428 @@
++  RecoverCompanionFrames: 0
+@@ -397,0 +451 @@
++  SavePersistentMemory: 0
+@@ -399,0 +454 @@
++  SearchProvidersFor10S: 0
+@@ -415,0 +471 @@
++  ShellSetsRoaming: 0
+@@ -427,0 +484,2 @@
++  SingleSignOnWithAccount: 0
++  SiteInfoBadgeAlternateStyle: 0
+@@ -444,0 +503 @@
++  SuppressLaunchUriWarningForTrustedPackagedApps: 0
+@@ -461,0 +521 @@
++  ToolBarForEmbeddedPdf: 0
+@@ -470,0 +531,2 @@
++  UefiExposeAcpiTable: 0
++  UefiForceEnableDebugging: 0
+@@ -477 +539,2 @@
+-  UseDdiForHands: 0
++  UseDdiForHandsOnDesktop: 0
++  UseDdiForHandsOnDevice: 0
+@@ -480 +542,0 @@
+-  UseSystemBackButtonEdge: 0
+@@ -482 +544 @@
+-  UserActivitiesPlatformOptIn: 0
++  UserModeVMBusPipeIO: 0
+@@ -483,0 +546,2 @@
++  VSmbTestHooks: 0
++  VSmbUserModeVmbus: 0
+@@ -487,0 +552,3 @@
++  VmChipsetLoadFirmwareFromFile: 0
++  VmChipsetLoadStagingFirmware: 0
++  VmChipsetPackageStagingFirmware: 0
+@@ -495,0 +563,2 @@
++  WSL_VM_Mode: 0
++  WSL_WslFs: 0
+@@ -502 +570,0 @@
+-  WerUploadProtocols: 0
+@@ -518,0 +587,2 @@
++  XblAuthGamerAccountCleared: 0
++  XblAuthGamerAccountSet: 0
+@@ -576,0 +647,6 @@
++  CDPAllowRemoteSystemsWinRTAPIsBeingDeveloped: 17381399
++  CDPCloudClipboardMonitor: 11127429
++  CDPRemoteSystemWinAppRegistrationAPIs: 13188677
++  COINCampaignCopyPasteAcrossMultipApps: 17325299
++  COINCampaignCopySameItemAgain: 17325319
++  COINCampaignUndoPaste: 17325331
+@@ -592,0 +669,2 @@
++  ClipboardHistoryBuffer: 13073688
++  ClipboardShellUI: 14903304
+@@ -606,0 +685,6 @@
++  CloudStoreFaultInCloudData: 14113884
++  CloudStoreOnActivityFeed: 10942792
++  CloudStoreOnActivityFeedOnWcos: 16311570
++  CloudStorePolicySyncOnSubstrate: 14114247
++  CloudStoreSyncOnSubstrate: 13273215
++  CloudStoreSyncOnSubstrateForAAD: 14114146
+@@ -612,0 +697 @@
++  ConnectedAnimationConfigurations: 16173747
+@@ -645,0 +731 @@
++  DesktopScreenClipping: 15333818
+@@ -655,0 +742 @@
++  DirectDisplayApi: 8185225
+@@ -679,0 +767 @@
++  EnableStartOnAFCOnWCOS: 16430322
+@@ -682,0 +771 @@
++  ExpressiveInput_EastAsiaSupport: 15381336
+@@ -717,0 +807 @@
++  ImproveKeyTypingExperienceRS5: 15574621
+@@ -792 +881,0 @@
+-  MultiScreenAssignedAccess: 7557783
+@@ -800,0 +890 @@
++  NtpSoftLanding: 16503679
+@@ -809,0 +900 @@
++  OobeActivitySyncConsentPage: 15003065
+@@ -839,0 +931 @@
++  PinClipboardHistoryItems: 14903232
+@@ -882,0 +975,2 @@
++  ScoobeActivitySyncConsent: 16176534
++  ScoobeOfficeRegistryAccess: 17725168
+@@ -884,0 +979 @@
++  ScreenSketchApp: 15333788
+@@ -887,0 +983,2 @@
++  SensorReserved: 7983914
++  SensorReserved_Api: 10665299
+@@ -902,0 +1000 @@
++  SmartShadow: 13187976
+@@ -916,0 +1015 @@
++  TabDragSoftLanding: 16484603
+@@ -975,0 +1075 @@
++  WindowsInkWorkspaceImprovements: 15864989
+@@ -998 +1098 @@
+-  XamlWin32Hosting: 14195693
++  XamlPreserve3DDepth: 12546989
+@@ -1004,2 +1103,0 @@
+-  AOobeLocalAccount: 15533228
+-  AOobeRegionPage: 11958082
+@@ -1010 +1107,0 @@
+-  AllowInactiveTabsInAltTab: 13990645
+@@ -1013,3 +1109,0 @@
+-  AppSettings_TabShell: 14965981
+-  AppToAppLaunchSetting_TabShell: 15442253
+-  ApplicationViewTabReliability: 15519757
+@@ -1018,8 +1112 @@
+-  BrowserAppList: 13780435
+-  CDPCloudClipboardMonitor: 11127429
+-  COINCampaignCopyPasteAcrossMultipApps: 17325299
+-  COINCampaignCopySameItemAgain: 17325319
+-  COINCampaignUndoPaste: 17325331
+-  CarouselTabSetsOnTimeline: 14467192
+-  ClipboardHistoryBuffer: 13073688
+-  ClipboardShellUI: 14903304
++  CaptureExplorerHydrationCallStacks: 14166282
+@@ -1027,5 +1114 @@
+-  CloudStoreOnActivityFeed: 10942792
+-  CloudStoreOnActivityFeedOnWcos: 16311570
+-  CloudStorePolicySyncOnSubstrate: 14114247
+-  CloudStoreSyncOnSubstrate: 13273215
+-  CloudStoreSyncOnSubstrateForAAD: 14114146
++  ContainerDCOM: 12551329
+@@ -1036,2 +1119 @@
+-  DesktopScreenClipping: 15333818
+-  DesktopShellTSF3Integration: 15526640
++  DesktopSecondChanceOobe: 16198872
+@@ -1043,2 +1125,2 @@
+-  EnableStartOnAFCOnWCOS: 16430322
+-  ExpressiveInput_EastAsiaSupport: 15381336
++  EdgePinnedSecondaryTiles: 15920779
++  EnableStartBackupRestoreOnWCOS: 9416438
+@@ -1047 +1128,0 @@
+-  FileExplorerAppLaunchInNewTab: 16274015
+@@ -1050 +1130,0 @@
+-  FileExplorerNewTabAffordance: 13933315
+@@ -1051,0 +1132,2 @@
++  FluencySettings: 16486102
++  FluencySettingsWCOS: 16843937
+@@ -1057,0 +1140 @@
++  Hub_DiagnosticMode: 10946770
+@@ -1059,2 +1142,2 @@
+-  ImproveKeyTypingExperienceRS5: 15574621
+-  KickOutKickInCatA: 15926366
++  ImprovedStraightLineInkPrediction: 16404893
++  LanguageGenerationWhenLidClosed: 16487099
+@@ -1064 +1146,0 @@
+-  NtpSoftLanding: 16503679
+@@ -1066 +1147,0 @@
+-  OobeActivitySyncConsentPage: 15003065
+@@ -1069 +1149,0 @@
+-  PinClipboardHistoryItems: 14903232
+@@ -1071,0 +1152 @@
++  ReportEdgeActivationFailure: 10121720
+@@ -1073,0 +1155,4 @@
++  ScoobeNetwork: 16242964
++  ScoobeOnedrive: 16243018
++  ScoobeOutro: 16243039
++  ScoobePhonePairing: 16243009
+@@ -1076 +1160,0 @@
+-  ScreenSketchApp: 15333788
+@@ -1079,2 +1162,0 @@
+-  SharedSuggestionsView: 13707781
+-  ShowEdgeTabsInAltTab: 17170166
+@@ -1084,9 +1165,0 @@
+-  TSF3CHSIME: 13068008
+-  TabCompanions: 12190812
+-  TabCompanionsConfidenceLevel: 13636156
+-  TabCompanionsPWILOHotkey: 16029513
+-  TabCompanionsRelatedItems: 15072451
+-  TabCompanionsWIP3: 14648958
+-  TabDragSoftLanding: 16484603
+-  TabShell: 10727725
+-  TabShellSearch: 12223789
+@@ -1094,5 +1166,0 @@
+-  TabThumbnailFactory: 13180860
+-  TabbedShellPWILOVirtualTabRestore: 14999469
+-  TabbedShellPWILOWithUX: 12190818
+-  TabletModeTabShellSwitcher: 16049584
+-  TabsInAppViewDataSource: 16606646
+@@ -1102 +1169,0 @@
+-  UnmetRequirementsChanged: 11895254
+@@ -1103,0 +1171,2 @@
++  VblankInkPrediction: 16404897
++  WatsonizeActivationFailures: 17031106
+@@ -1107,2 +1175,0 @@
+-  WindowsInkWorkspaceImprovements: 15864989
+-  XAMLLanguageBar: 13618171
+@@ -1110 +1176,0 @@
+-  XamlAltTabView: 7923995
+@@ -1115,0 +1182 @@
++  AOobeLocalAccount: 15533228
+@@ -1117,2 +1183,0 @@
+-  AOobeZdpPage: 12076160
+-  AggressiveTitleBarHookup: 17150926
+@@ -1121,0 +1187 @@
++  AutopilotESTS: 15705023
+@@ -1128 +1193,0 @@
+-  CDPRemoteSystemWinAppRegistrationAPIs: 13188677
+@@ -1130 +1194,0 @@
+-  CaptureExplorerHydrationCallStacks: 14166282
+@@ -1134 +1197,0 @@
+-  ConnectedAnimationConfigurations: 16173747
+@@ -1136,0 +1200 @@
++  DP_AUX_V1: 13688880
+@@ -1150,0 +1215 @@
++  FileExplorerPWILO: 15709118
+@@ -1152,4 +1216,0 @@
+-  FluencySettings: 16486102
+-  FluencySettingsWCOS: 16843937
+-  H264_DX12_VideoDecode: 13198365
+-  H265_DX12_VideoDecode: 12790342
+@@ -1162,0 +1224 @@
++  Hub_EmulationMode: 11424614
+@@ -1164 +1225,0 @@
+-  ImprovedStraightLineInkPrediction: 16404893
+@@ -1171,2 +1232 @@
+-  OobeZdpDCAT: 15933296
+-  PWILOEnhancedRebootToast: 13023049
++  PackagedServices: 17172731
+@@ -1178 +1237,0 @@
+-  ScoobeCortana: 16243024
+@@ -1184 +1243 @@
+-  SideToSideEntrance: 16257030
++  SharedSuggestionsView: 13707781
+@@ -1191,0 +1251,2 @@
++  TabShell: 10727725
++  TabShellSearch: 12223789
+@@ -1193,0 +1255,3 @@
++  TaskbarEdgeFavicon: 17154140
++  TaskbarEdgeTabBlowout: 12575415
++  TaskbarTabbedOneClick: 17154245
+@@ -1196,2 +1260 @@
+-  UseTabAdminBadge: 16958527
+-  VblankInkPrediction: 16404897
++  XamlAltTabView: 7923995
+@@ -1204,0 +1268,2 @@
++  AOobeRegionPage: 11958082
++  AOobeZdpPage: 12076160
+@@ -1222,0 +1288 @@
++  AutoRecoverEdgeAfterCrash: 17207393
+@@ -1226,0 +1293 @@
++  BrokeredDisplays_TestMode: 17473580
+@@ -1232 +1299 @@
+-  CDPAllowRemoteSystemsWinRTAPIsBeingDeveloped: 17381399
++  CDPAppResourceAPI: 15604978
+@@ -1239 +1305,0 @@
+-  CanContentRenderOutsideBounds: 14086920
+@@ -1244 +1310 @@
+-  CloudStoreFaultInCloudData: 14113884
++  CommandBarFlyout: 15918174
+@@ -1249 +1314,0 @@
+-  ContainerDCOM: 12551329
+@@ -1252,2 +1316,0 @@
+-  CortanaCollections: 10171415
+-  CortanaCollectionsLeftRail: 14666877
+@@ -1260,0 +1324 @@
++  DataSourceReaderAPI: 14195815
+@@ -1267,2 +1331 @@
+-  DesktopSecondChanceOobe: 16198872
+-  DirectDisplayApi: 8185225
++  DesktopShellTSF3Integration: 15526640
+@@ -1270,0 +1334 @@
++  DirectDisplayApi_Wave2: 15888824
+@@ -1271,0 +1336 @@
++  DisplayEnhancementService: 13263365
+@@ -1279 +1343,0 @@
+-  EdgePinnedSecondaryTiles: 15920779
+@@ -1284 +1347,0 @@
+-  EnableStartBackupRestoreOnWCOS: 9416438
+@@ -1300,0 +1364 @@
++  FileExplorerThemeOptions: 17512854
+@@ -1307,0 +1372,4 @@
++  FuzzyInputOnXamlKeyboard: 9550325
++  H264_DX12_VideoDecode: 13198365
++  H265_DX12_VideoDecode: 12790342
++  HPDWakeFiltering: 17586977
+@@ -1315 +1382,0 @@
+-  Hub_ComposableShell: 11153301
+@@ -1317,2 +1383,0 @@
+-  Hub_DiagnosticMode: 10946770
+-  Hub_EmulationMode: 11424614
+@@ -1334 +1398,0 @@
+-  IsResponsiveToOcclusions: 14086919
+@@ -1336 +1399,0 @@
+-  LanguageGenerationWhenLidClosed: 16487099
+@@ -1337,0 +1401 @@
++  LegacyHPDFiltering: 15689327
+@@ -1359,0 +1424 @@
++  OobeZdpDCAT: 15933296
+@@ -1361,0 +1427 @@
++  PWILOEnhancedRebootToast: 13023049
+@@ -1364 +1429,0 @@
+-  PackagedServices: 17172731
+@@ -1391 +1456 @@
+-  SCPSizesContentToTemplatedParent: 17541780
++  SVR_GetPresentStats_Rotation: 17716364
+@@ -1393,8 +1458 @@
+-  ScoobeActivitySyncConsent: 16176534
+-  ScoobeNetwork: 16242964
+-  ScoobeOnedrive: 16243018
+-  ScoobeOutro: 16243039
+-  ScoobePhonePairing: 16243009
+-  ScopedResources: 11941928
+-  SensorReserved: 7983914
+-  SensorReserved_Api: 10665299
++  ScoobeCortana: 16243024
+@@ -1405 +1463 @@
+-  SmartShadow: 13187976
++  SmartShadowImplementation: 17664181
+@@ -1418,0 +1477 @@
++  TSF3CHSIME: 13068008
+@@ -1421 +1479,0 @@
+-  TabCompanionsTimelineTesting: 11974217
+@@ -1460,0 +1519 @@
++  XAMLLanguageBar: 13618171
+@@ -1463 +1521,0 @@
+-  XamlBasic: 13502916
+@@ -1465 +1522,0 @@
+-  XamlMotionSystem: 13450050
+@@ -1469 +1525,0 @@
+-  XamlPreserve3DDepth: 12546989

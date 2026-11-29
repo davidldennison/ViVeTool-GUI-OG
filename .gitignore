@@ -1,0 +1,15 @@
+**/bin/**
+!mach2/bin/
+!mach2/bin/arm64/
+!mach2/bin/x64/
+!mach2/bin/x86/
+mach2/bin/**/*
+!mach2/bin/arm64/msdia140.dll
+!mach2/bin/x64/msdia140.dll
+!mach2/bin/x86/msdia140.dll
+**/obj/**
+**/vcpkg_installed/**
+**/.vs/**
+**/TestResults/**
+*.user
+*.suo
