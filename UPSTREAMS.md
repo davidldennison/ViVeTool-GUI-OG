@@ -1,4 +1,6 @@
-# Component provenance
+# ViVeTool-GUI-OG: component provenance
+
+Maintained by **David Dennison**. This is the conservative fixed edition; see [VERSIONS.md](VERSIONS.md) to distinguish it from Revamped and Remastered, and [CREDITS.md](CREDITS.md) for original authors and license notices.
 
 This repository is a source snapshot assembled from three projects. The original component histories remain separate; this file records their source revisions and the local fixes carried into this combined repository.
 
